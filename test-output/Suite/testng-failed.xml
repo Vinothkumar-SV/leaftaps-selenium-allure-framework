@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="5">
+  <listeners>
+    <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)" verbose="5">
+    <classes>
+      <class name="com.leaftaps.testcases.TC005_DeleteLead">
+        <methods>
+          <include name="setData"/>
+          <include name="setUpClass"/>
+          <include name="postCondition"/>
+          <include name="tearDownClass"/>
+          <include name="automateDeleteLead"/>
+          <include name="preCondition"/>
+        </methods>
+      </class> <!-- com.leaftaps.testcases.TC005_DeleteLead -->
+      <class name="com.leaftaps.testcases.TC004_EditLead">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="postCondition"/>
+          <include name="automateEditLead"/>
+          <include name="tearDownClass"/>
+          <include name="setData"/>
+          <include name="preCondition"/>
+        </methods>
+      </class> <!-- com.leaftaps.testcases.TC004_EditLead -->
+      <class name="com.leaftaps.testcases.TC002_VerifyLogout">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="postCondition"/>
+          <include name="runLogout"/>
+          <include name="tearDownClass"/>
+          <include name="setData"/>
+          <include name="preCondition"/>
+        </methods>
+      </class> <!-- com.leaftaps.testcases.TC002_VerifyLogout -->
+      <class name="com.leaftaps.testcases.TC001_VerifyLogin">
+        <methods>
+          <include name="runLogin"/>
+          <include name="setUpClass"/>
+          <include name="postCondition"/>
+          <include name="tearDownClass"/>
+          <include name="setData"/>
+          <include name="preCondition"/>
+        </methods>
+      </class> <!-- com.leaftaps.testcases.TC001_VerifyLogin -->
+      <class name="com.leaftaps.testcases.TC003_CreateLead">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="postCondition"/>
+          <include name="tearDownClass"/>
+          <include name="setData"/>
+          <include name="automateCreateLead"/>
+          <include name="preCondition"/>
+        </methods>
+      </class> <!-- com.leaftaps.testcases.TC003_CreateLead -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
